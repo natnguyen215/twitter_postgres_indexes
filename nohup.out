@@ -1,0 +1,25 @@
+================================================================================
+load pg_denormalized
+================================================================================
+0.00user 0.00system 0:00.00elapsed 100%CPU (0avgtext+0avgdata 1920maxresident)k
+0inputs+0outputs (0major+86minor)pagefaults 0swaps
+ERROR:  invalid input syntax for type json
+DETAIL:  Expected ":", but found ",".
+CONTEXT:  JSON data, line 1: ...quotes\/826043893338742784\/3-rboPrR_normal.jpg",...
+COPY tweets_jsonb, line 12517, column data: "{"created_at":"Sat Jan 02 00:05:48 +0000 2021","id":1345159320233598976,"id_str":"134515932023359897..."
+ERROR:  invalid input syntax for type json
+DETAIL:  Expected ":", but found ",".
+CONTEXT:  JSON data, line 1: ...238143688708\/Z8UMfmC7_normal.jpg","pris Flores",...
+COPY tweets_jsonb, line 13395, column data: "{"created_at":"Tue Jan 05 00:05:54 +0000 2021","id":1346246509243879425,"id_str":"134624650924387942..."
+ERROR:  invalid input syntax for type json
+DETAIL:  Expected "," or "}", but found ":".
+CONTEXT:  JSON data, line 1: ...ile_images\/1032279765862965248\/MaAIgBaS_norls":...
+COPY tweets_jsonb, line 13393, column data: "{"created_at":"Fri Jan 01 00:04:38 +0000 2021","id":1344796638037090304,"id_str":"134479663803709030..."
+ERROR:  invalid input syntax for type json
+DETAIL:  Token "h" is invalid.
+CONTEXT:  JSON data, line 1: ...ll,"in_reply_to_status_id_str":null,"in_rep720,"h...
+COPY tweets_jsonb, line 12556, column data: "{"created_at":"Sun Jan 10 00:05:26 +0000 2021","id":1348058331433246722,"id_str":"134805833143324672..."
+ERROR:  invalid input syntax for type json
+DETAIL:  Token "ount" is invalid.
+CONTEXT:  JSON data, line 1: ...ll,"time_zone":null,"geo_enabled":true,"lang"ount...
+COPY tweets_jsonb, line 12910, column data: "{"created_at":"Fri Jan 08 00:05:25 +0000 2021","id":1347333551025512454,"id_str":"134733355102551245..."
