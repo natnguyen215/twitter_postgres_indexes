@@ -1,7 +1,10 @@
-time="2026-12-09T18:51:01-08:00" level=warning msg="/home/natnguyen/twitter_postgres_indexes/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+time="2026-12-09T18:52:52-08:00" level=warning msg="/home/natnguyen/twitter_postgres_indexes/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
 sql.normalized_batch/01.sql pass
-sql.normalized_batch/02.sql canceled
+sql.normalized_batch/02.sql pass
+sql.normalized_batch/03.sql pass
+sql.normalized_batch/04.sql pass
+sql.normalized_batch/05.sql pass
 
-real	0m20.176s
-user	0m0.089s
-sys	0m0.064s
+real	0m0.617s
+user	0m0.079s
+sys	0m0.068s
