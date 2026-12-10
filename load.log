@@ -1,0 +1,131 @@
+================================================================================
+load pg_denormalized
+================================================================================
+COPY 2979992
+COPY 3038917
+COPY 3044365
+COPY 3189325
+COPY 3143286
+COPY 3129896
+COPY 3157691
+COPY 3148130
+COPY 3306556
+COPY 3376266
+2520.99user 542.52system 2:26:22elapsed 34%CPU (0avgtext+0avgdata 18560maxresident)k
+8999776inputs+201344outputs (1major+60481minor)pagefaults 0swaps
+================================================================================
+load pg_normalized_batch
+================================================================================
+2026-12-05 03:50:48.769773 /data/tweets/geoTwitter21-01-01.zip
+2026-12-05 03:51:02.007289 insert_tweets i= 0
+Traceback (most recent call last):
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 427, in <module>
+    insert_tweets(connection,tweets,args.batch_size)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 150, in insert_tweets
+    _insert_tweets(connection, tweet_batch)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 192, in _insert_tweets
+    'urls':tweet['user']['urls'],
+           ~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'urls'
+2026-12-05 03:50:48.769224 /data/tweets/geoTwitter21-01-04.zip
+2026-12-05 03:51:03.545563 insert_tweets i= 0
+Traceback (most recent call last):
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 427, in <module>
+    insert_tweets(connection,tweets,args.batch_size)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 150, in insert_tweets
+    _insert_tweets(connection, tweet_batch)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 192, in _insert_tweets
+    'urls':tweet['user']['urls'],
+           ~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'urls'
+2026-12-05 03:50:48.768997 /data/tweets/geoTwitter21-01-02.zip
+2026-12-05 03:51:03.935951 insert_tweets i= 0
+Traceback (most recent call last):
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 427, in <module>
+    insert_tweets(connection,tweets,args.batch_size)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 150, in insert_tweets
+    _insert_tweets(connection, tweet_batch)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 192, in _insert_tweets
+    'urls':tweet['user']['urls'],
+           ~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'urls'
+2026-12-05 03:50:48.769260 /data/tweets/geoTwitter21-01-09.zip
+2026-12-05 03:51:03.867764 insert_tweets i= 0
+Traceback (most recent call last):
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 427, in <module>
+    insert_tweets(connection,tweets,args.batch_size)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 150, in insert_tweets
+    _insert_tweets(connection, tweet_batch)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 192, in _insert_tweets
+    'urls':tweet['user']['urls'],
+           ~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'urls'
+2026-12-05 03:50:48.768665 /data/tweets/geoTwitter21-01-05.zip
+2026-12-05 03:51:04.122832 insert_tweets i= 0
+Traceback (most recent call last):
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 427, in <module>
+    insert_tweets(connection,tweets,args.batch_size)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 150, in insert_tweets
+    _insert_tweets(connection, tweet_batch)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 192, in _insert_tweets
+    'urls':tweet['user']['urls'],
+           ~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'urls'
+2026-12-05 03:50:48.770063 /data/tweets/geoTwitter21-01-10.zip
+2026-12-05 03:51:04.332040 insert_tweets i= 0
+Traceback (most recent call last):
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 427, in <module>
+    insert_tweets(connection,tweets,args.batch_size)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 150, in insert_tweets
+    _insert_tweets(connection, tweet_batch)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 192, in _insert_tweets
+    'urls':tweet['user']['urls'],
+           ~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'urls'
+2026-12-05 03:50:48.769378 /data/tweets/geoTwitter21-01-07.zip
+2026-12-05 03:51:04.393567 insert_tweets i= 0
+Traceback (most recent call last):
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 427, in <module>
+    insert_tweets(connection,tweets,args.batch_size)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 150, in insert_tweets
+    _insert_tweets(connection, tweet_batch)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 192, in _insert_tweets
+    'urls':tweet['user']['urls'],
+           ~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'urls'
+2026-12-05 03:50:48.770446 /data/tweets/geoTwitter21-01-03.zip
+2026-12-05 03:51:04.885747 insert_tweets i= 0
+Traceback (most recent call last):
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 427, in <module>
+    insert_tweets(connection,tweets,args.batch_size)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 150, in insert_tweets
+    _insert_tweets(connection, tweet_batch)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 192, in _insert_tweets
+    'urls':tweet['user']['urls'],
+           ~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'urls'
+2026-12-05 03:50:48.769977 /data/tweets/geoTwitter21-01-08.zip
+2026-12-05 03:51:05.502453 insert_tweets i= 0
+Traceback (most recent call last):
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 427, in <module>
+    insert_tweets(connection,tweets,args.batch_size)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 150, in insert_tweets
+    _insert_tweets(connection, tweet_batch)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 192, in _insert_tweets
+    'urls':tweet['user']['urls'],
+           ~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'urls'
+2026-12-05 03:50:48.768646 /data/tweets/geoTwitter21-01-06.zip
+2026-12-05 03:51:08.613192 insert_tweets i= 0
+Traceback (most recent call last):
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 427, in <module>
+    insert_tweets(connection,tweets,args.batch_size)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 150, in insert_tweets
+    _insert_tweets(connection, tweet_batch)
+  File "/home/natnguyen/twitter_postgres_indexes/load_tweets_batch.py", line 192, in _insert_tweets
+    'urls':tweet['user']['urls'],
+           ~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'urls'
+Command exited with non-zero status 10
+200.10user 16.01system 0:27.51elapsed 785%CPU (0avgtext+0avgdata 2673280maxresident)k
+12696inputs+4064outputs (40major+6679320minor)pagefaults 0swaps
